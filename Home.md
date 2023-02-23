@@ -1,5 +1,13 @@
-For 7 weeks, I undertook a Media Internship project at the University of Adelaide where I worked with the Learning Enhancement and Innovation (LEI) Media Production Team to develop a working prototype of the Media Hub - a searchable and organised repository for Media Assets created by/with the LEI Media Production team for re-use within the university for teaching and learning (i.e. non-commercial) purposes. This tool would allow LEI staff to easily find and preview media assets to use in course development without having to manually search through Box folders. 
+Media Hub is a searchable, navigable repository of reusable media assets, created and sourced by the Media Production team within LEI. The tool is aimed to be used by professional and academic staff at the University of Adelaide to find material to use and re-use within their own courses. 
 
-The project involved communicating with the Media Production Team to define the scope and required features of the Media Hub, as well as obtain feedback regarding the user interfaces. Great consideration was taken to align to the Media Production Team's style guide and standards. Tasks were tracked in Jira and technical processes were documented in the team's Confluence (now reorganised in this wiki).
+## Objective
+The primary objective of the Media Hub project is to develop a framework that supports the cataloguing, sourcing and reuse of high-quality media for online and blended courses. 
 
-This Media Hub prototype is developed using Vue3 (Composition API and Single File Components), TypeScript and Tailwind CSS. The database is maintained in Google's Cloud Firestore and media thumbnails are stored in Cloud Storage.
+Courses designed and developed at the University of Adelaide have much opportunity for crossover and reuse of material. Currently, there is no central supported way to catalogue material, in particular media content which is costly to produce, search that material and select it for reuse in new courses that are being developed. Such a tool would see significant cost saving and value add to all media produced within LEI and allow course budgets and time to be spent on new media, innovative practice and quality uplift beyond what is currently possible.
+
+## Scope
+A **minimum viable product** containing two products to be considered and developed in parallel: 
+* An interface to upload, add data and submit new media to the database/site
+* A site to navigate the existing library with ability to search and filter using keywords, tags, collections, etc
+
+
