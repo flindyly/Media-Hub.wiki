@@ -3,5 +3,3 @@ For 7 weeks, I undertook a Media Internship project at the University of Adelaid
 The project involved communicating with the Media Production Team to define the scope and required features of the Media Hub, as well as obtain feedback regarding the user interfaces. Great consideration was taken to align to the Media Production Team's style guide and standards. Tasks were tracked in Jira and technical processes were documented in the team's Confluence (now reorganised in this wiki).
 
 This Media Hub prototype is developed using Vue3 (Composition API and Single File Components), TypeScript and Tailwind CSS. The database is maintained in Google's Cloud Firestore and media thumbnails are stored in Cloud Storage.
-
-## Contents
