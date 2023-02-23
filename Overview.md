@@ -1,1 +1,0 @@
-The Media Hub is a searchable and organised repository for Media Assets created by/with the LEI Media Production team for re-use within the University of Adelaide for teaching and learning (i.e. non-commercial) purposes.
